@@ -1,0 +1,49 @@
+.box {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.ok {
+  border-color: var(--ok);
+}
+
+.bad {
+  border-color: var(--fail);
+  background: var(--fail-soft);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--text-dim);
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--text-dim);
+}
+
+.ips strong {
+  color: var(--text);
+}
+
+.text {
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+}

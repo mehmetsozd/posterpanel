@@ -1,0 +1,67 @@
+.meta {
+  color: var(--text-faint);
+  font-size: var(--text-sm);
+}
+
+.error {
+  color: var(--fail);
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: var(--space-4);
+}
+
+.groupTitle {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+}
+
+.checks {
+  margin: 0;
+  padding: var(--space-2) 0;
+  list-style: none;
+}
+
+.check {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  column-gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+}
+
+.check > :first-child {
+  grid-row: span 2;
+  margin-top: 2px;
+}
+
+.checkLabel {
+  font-weight: 500;
+}
+
+.checkDetail {
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-4);
+}
+
+.fact dt {
+  color: var(--text-faint);
+  font-size: var(--text-xs);
+}
+
+.fact dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}

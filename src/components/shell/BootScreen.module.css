@@ -1,0 +1,19 @@
+.boot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  height: 100%;
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.boot p {
+  max-width: 44ch;
+  color: var(--text-dim);
+}
+
+.loading {
+  color: var(--text-faint);
+}

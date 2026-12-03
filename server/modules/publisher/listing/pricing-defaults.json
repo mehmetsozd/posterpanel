@@ -1,0 +1,951 @@
+{
+ "sizes": [
+  "Digital Download",
+  "13×18 cm - 5×7”",
+  "15×20 cm - 6×8”",
+  "20×25 cm - 8×10”",
+  "21×29.7 cm - 8×12”",
+  "27×35 cm - 11×14”",
+  "28×43 cm - (11×17”)",
+  "A3 (29.7×42 cm)",
+  "30×40 cm - 12×16”",
+  "30×45 cm - 12×18”",
+  "40×50 cm - 16×20”",
+  "40×60 cm - 16×24”",
+  "A2 (42×59.4 cm)",
+  "45×60 cm - 18×24”",
+  "50×70 cm - 20×28”",
+  "A1 (59.4×84.1 cm)",
+  "60×80 cm - 24×32”",
+  "60×90 cm - 24×36”",
+  "70×100 cm - 28×40”",
+  "75×100 cm - 30×40”",
+  "A0 (84.1×118.9 cm)",
+  "25x25cm / 10x10\"",
+  "30x30 cm / 12x12\"",
+  "35x35 cm / 14x14\"",
+  "40x40 cm /16x16\"",
+  "45x45 cm /18x18\"",
+  "50x50 cm / 20x20\"",
+  "70x70 cm / 28x28\""
+ ],
+ "frames": [
+  "Digital Download",
+  "No Frame",
+  "White Wooden Framed",
+  "Wood Wooden Framed",
+  "Dark Wood Wooden Framed",
+  "Black Wooden Framed"
+ ],
+ "tables": {
+  "1": {
+   "Digital Download": {
+    "Digital Download": 13.99,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "13×18 cm - 5×7”": {
+    "Digital Download": null,
+    "No Frame": 47,
+    "White Wooden Framed": 103.44,
+    "Wood Wooden Framed": 103.44,
+    "Dark Wood Wooden Framed": 103.44,
+    "Black Wooden Framed": 103.44
+   },
+   "15×20 cm - 6×8”": {
+    "Digital Download": null,
+    "No Frame": 48,
+    "White Wooden Framed": 105.95,
+    "Wood Wooden Framed": 105.95,
+    "Dark Wood Wooden Framed": 105.95,
+    "Black Wooden Framed": 105.95
+   },
+   "20×25 cm - 8×10”": {
+    "Digital Download": null,
+    "No Frame": 50,
+    "White Wooden Framed": 112.95,
+    "Wood Wooden Framed": 112.95,
+    "Dark Wood Wooden Framed": 112.95,
+    "Black Wooden Framed": 112.95
+   },
+   "21×29.7 cm - 8×12”": {
+    "Digital Download": null,
+    "No Frame": 51,
+    "White Wooden Framed": 123.95,
+    "Wood Wooden Framed": 123.95,
+    "Dark Wood Wooden Framed": 123.95,
+    "Black Wooden Framed": 123.95
+   },
+   "27×35 cm - 11×14”": {
+    "Digital Download": null,
+    "No Frame": 54,
+    "White Wooden Framed": 149.95,
+    "Wood Wooden Framed": 149.95,
+    "Dark Wood Wooden Framed": 149.95,
+    "Black Wooden Framed": 149.95
+   },
+   "28×43 cm - (11×17”)": {
+    "Digital Download": null,
+    "No Frame": 55,
+    "White Wooden Framed": 154.95,
+    "Wood Wooden Framed": 154.95,
+    "Dark Wood Wooden Framed": 154.95,
+    "Black Wooden Framed": 154.95
+   },
+   "A3 (29.7×42 cm)": {
+    "Digital Download": null,
+    "No Frame": 57,
+    "White Wooden Framed": 161.95,
+    "Wood Wooden Framed": 161.95,
+    "Dark Wood Wooden Framed": 161.95,
+    "Black Wooden Framed": 161.95
+   },
+   "30×40 cm - 12×16”": {
+    "Digital Download": null,
+    "No Frame": 59,
+    "White Wooden Framed": 171,
+    "Wood Wooden Framed": 171,
+    "Dark Wood Wooden Framed": 171,
+    "Black Wooden Framed": 171
+   },
+   "30×45 cm - 12×18”": {
+    "Digital Download": null,
+    "No Frame": 64,
+    "White Wooden Framed": 179.96,
+    "Wood Wooden Framed": 179.96,
+    "Dark Wood Wooden Framed": 179.96,
+    "Black Wooden Framed": 179.96
+   },
+   "40×50 cm - 16×20”": {
+    "Digital Download": null,
+    "No Frame": 66,
+    "White Wooden Framed": 205.95,
+    "Wood Wooden Framed": 205.95,
+    "Dark Wood Wooden Framed": 205.95,
+    "Black Wooden Framed": 205.95
+   },
+   "40×60 cm - 16×24”": {
+    "Digital Download": null,
+    "No Frame": 68,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A2 (42×59.4 cm)": {
+    "Digital Download": null,
+    "No Frame": 70,
+    "White Wooden Framed": 209.95,
+    "Wood Wooden Framed": 209.95,
+    "Dark Wood Wooden Framed": 209.95,
+    "Black Wooden Framed": 209.95
+   },
+   "45×60 cm - 18×24”": {
+    "Digital Download": null,
+    "No Frame": 76,
+    "White Wooden Framed": 270.95,
+    "Wood Wooden Framed": 270.95,
+    "Dark Wood Wooden Framed": 270.95,
+    "Black Wooden Framed": 270.95
+   },
+   "50×70 cm - 20×28”": {
+    "Digital Download": null,
+    "No Frame": 85,
+    "White Wooden Framed": 285.95,
+    "Wood Wooden Framed": 285.95,
+    "Dark Wood Wooden Framed": 285.95,
+    "Black Wooden Framed": 285.95
+   },
+   "A1 (59.4×84.1 cm)": {
+    "Digital Download": null,
+    "No Frame": 94,
+    "White Wooden Framed": 336.43,
+    "Wood Wooden Framed": 336.43,
+    "Dark Wood Wooden Framed": 336.43,
+    "Black Wooden Framed": 336.43
+   },
+   "60×80 cm - 24×32”": {
+    "Digital Download": null,
+    "No Frame": 98,
+    "White Wooden Framed": 344,
+    "Wood Wooden Framed": 344,
+    "Dark Wood Wooden Framed": 344,
+    "Black Wooden Framed": 344
+   },
+   "60×90 cm - 24×36”": {
+    "Digital Download": null,
+    "No Frame": 101,
+    "White Wooden Framed": 370.95,
+    "Wood Wooden Framed": 370.95,
+    "Dark Wood Wooden Framed": 370.95,
+    "Black Wooden Framed": 370.95
+   },
+   "70×100 cm - 28×40”": {
+    "Digital Download": null,
+    "No Frame": 103,
+    "White Wooden Framed": 412.95,
+    "Wood Wooden Framed": 412.95,
+    "Dark Wood Wooden Framed": 412.95,
+    "Black Wooden Framed": 412.95
+   },
+   "75×100 cm - 30×40”": {
+    "Digital Download": null,
+    "No Frame": 106,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A0 (84.1×118.9 cm)": {
+    "Digital Download": null,
+    "No Frame": 109,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "25x25cm / 10x10\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30x30 cm / 12x12\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "35x35 cm / 14x14\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40x40 cm /16x16\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "45x45 cm /18x18\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "50x50 cm / 20x20\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "70x70 cm / 28x28\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   }
+  },
+  "2": {
+   "Digital Download": {
+    "Digital Download": 16.99,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "13×18 cm - 5×7”": {
+    "Digital Download": null,
+    "No Frame": 58,
+    "White Wooden Framed": 199,
+    "Wood Wooden Framed": 199,
+    "Dark Wood Wooden Framed": 199,
+    "Black Wooden Framed": 199
+   },
+   "15×20 cm - 6×8”": {
+    "Digital Download": null,
+    "No Frame": 63,
+    "White Wooden Framed": 210,
+    "Wood Wooden Framed": 210,
+    "Dark Wood Wooden Framed": 210,
+    "Black Wooden Framed": 210
+   },
+   "20×25 cm - 8×10”": {
+    "Digital Download": null,
+    "No Frame": 67,
+    "White Wooden Framed": 220,
+    "Wood Wooden Framed": 220,
+    "Dark Wood Wooden Framed": 220,
+    "Black Wooden Framed": 220
+   },
+   "21×29.7 cm - 8×12”": {
+    "Digital Download": null,
+    "No Frame": 72,
+    "White Wooden Framed": 230,
+    "Wood Wooden Framed": 230,
+    "Dark Wood Wooden Framed": 230,
+    "Black Wooden Framed": 230
+   },
+   "27×35 cm - 11×14”": {
+    "Digital Download": null,
+    "No Frame": 76,
+    "White Wooden Framed": 260,
+    "Wood Wooden Framed": 260,
+    "Dark Wood Wooden Framed": 260,
+    "Black Wooden Framed": 260
+   },
+   "28×43 cm - (11×17”)": {
+    "Digital Download": null,
+    "No Frame": 79,
+    "White Wooden Framed": 300,
+    "Wood Wooden Framed": 300,
+    "Dark Wood Wooden Framed": 300,
+    "Black Wooden Framed": 300
+   },
+   "A3 (29.7×42 cm)": {
+    "Digital Download": null,
+    "No Frame": 82,
+    "White Wooden Framed": 310,
+    "Wood Wooden Framed": 310,
+    "Dark Wood Wooden Framed": 310,
+    "Black Wooden Framed": 310
+   },
+   "30×40 cm - 12×16”": {
+    "Digital Download": null,
+    "No Frame": 82,
+    "White Wooden Framed": 315,
+    "Wood Wooden Framed": 315,
+    "Dark Wood Wooden Framed": 315,
+    "Black Wooden Framed": 315
+   },
+   "30×45 cm - 12×18”": {
+    "Digital Download": null,
+    "No Frame": 86,
+    "White Wooden Framed": 340,
+    "Wood Wooden Framed": 340,
+    "Dark Wood Wooden Framed": 340,
+    "Black Wooden Framed": 340
+   },
+   "40×50 cm - 16×20”": {
+    "Digital Download": null,
+    "No Frame": 90,
+    "White Wooden Framed": 380,
+    "Wood Wooden Framed": 380,
+    "Dark Wood Wooden Framed": 380,
+    "Black Wooden Framed": 380
+   },
+   "40×60 cm - 16×24”": {
+    "Digital Download": null,
+    "No Frame": 97,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A2 (42×59.4 cm)": {
+    "Digital Download": null,
+    "No Frame": 99,
+    "White Wooden Framed": 410,
+    "Wood Wooden Framed": 410,
+    "Dark Wood Wooden Framed": 410,
+    "Black Wooden Framed": 410
+   },
+   "45×60 cm - 18×24”": {
+    "Digital Download": null,
+    "No Frame": 106,
+    "White Wooden Framed": 440,
+    "Wood Wooden Framed": 440,
+    "Dark Wood Wooden Framed": 440,
+    "Black Wooden Framed": 440
+   },
+   "50×70 cm - 20×28”": {
+    "Digital Download": null,
+    "No Frame": 117,
+    "White Wooden Framed": 500,
+    "Wood Wooden Framed": 500,
+    "Dark Wood Wooden Framed": 500,
+    "Black Wooden Framed": 500
+   },
+   "A1 (59.4×84.1 cm)": {
+    "Digital Download": null,
+    "No Frame": 133,
+    "White Wooden Framed": 590,
+    "Wood Wooden Framed": 590,
+    "Dark Wood Wooden Framed": 590,
+    "Black Wooden Framed": 590
+   },
+   "60×80 cm - 24×32”": {
+    "Digital Download": null,
+    "No Frame": 135,
+    "White Wooden Framed": 610,
+    "Wood Wooden Framed": 610,
+    "Dark Wood Wooden Framed": 610,
+    "Black Wooden Framed": 610
+   },
+   "60×90 cm - 24×36”": {
+    "Digital Download": null,
+    "No Frame": 138,
+    "White Wooden Framed": 640,
+    "Wood Wooden Framed": 640,
+    "Dark Wood Wooden Framed": 640,
+    "Black Wooden Framed": 640
+   },
+   "70×100 cm - 28×40”": {
+    "Digital Download": null,
+    "No Frame": 141,
+    "White Wooden Framed": 700,
+    "Wood Wooden Framed": 700,
+    "Dark Wood Wooden Framed": 700,
+    "Black Wooden Framed": 700
+   },
+   "75×100 cm - 30×40”": {
+    "Digital Download": null,
+    "No Frame": 146,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A0 (84.1×118.9 cm)": {
+    "Digital Download": null,
+    "No Frame": 154,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "25x25cm / 10x10\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30x30 cm / 12x12\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "35x35 cm / 14x14\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40x40 cm /16x16\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "45x45 cm /18x18\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "50x50 cm / 20x20\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "70x70 cm / 28x28\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   }
+  },
+  "3": {
+   "Digital Download": {
+    "Digital Download": 19.99,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "13×18 cm - 5×7”": {
+    "Digital Download": null,
+    "No Frame": 68,
+    "White Wooden Framed": 270,
+    "Wood Wooden Framed": 270,
+    "Dark Wood Wooden Framed": 270,
+    "Black Wooden Framed": 270
+   },
+   "15×20 cm - 6×8”": {
+    "Digital Download": null,
+    "No Frame": 77,
+    "White Wooden Framed": 309,
+    "Wood Wooden Framed": 309,
+    "Dark Wood Wooden Framed": 309,
+    "Black Wooden Framed": 309
+   },
+   "20×25 cm - 8×10”": {
+    "Digital Download": null,
+    "No Frame": 83,
+    "White Wooden Framed": 335,
+    "Wood Wooden Framed": 335,
+    "Dark Wood Wooden Framed": 335,
+    "Black Wooden Framed": 335
+   },
+   "21×29.7 cm - 8×12”": {
+    "Digital Download": null,
+    "No Frame": 93,
+    "White Wooden Framed": 350,
+    "Wood Wooden Framed": 350,
+    "Dark Wood Wooden Framed": 350,
+    "Black Wooden Framed": 350
+   },
+   "27×35 cm - 11×14”": {
+    "Digital Download": null,
+    "No Frame": 98,
+    "White Wooden Framed": 379,
+    "Wood Wooden Framed": 379,
+    "Dark Wood Wooden Framed": 379,
+    "Black Wooden Framed": 379
+   },
+   "28×43 cm - (11×17”)": {
+    "Digital Download": null,
+    "No Frame": 103,
+    "White Wooden Framed": 390,
+    "Wood Wooden Framed": 390,
+    "Dark Wood Wooden Framed": 390,
+    "Black Wooden Framed": 390
+   },
+   "A3 (29.7×42 cm)": {
+    "Digital Download": null,
+    "No Frame": 106,
+    "White Wooden Framed": 430,
+    "Wood Wooden Framed": 430,
+    "Dark Wood Wooden Framed": 430,
+    "Black Wooden Framed": 430
+   },
+   "30×40 cm - 12×16”": {
+    "Digital Download": null,
+    "No Frame": 104,
+    "White Wooden Framed": 420,
+    "Wood Wooden Framed": 420,
+    "Dark Wood Wooden Framed": 420,
+    "Black Wooden Framed": 420
+   },
+   "30×45 cm - 12×18”": {
+    "Digital Download": null,
+    "No Frame": 108,
+    "White Wooden Framed": 460,
+    "Wood Wooden Framed": 460,
+    "Dark Wood Wooden Framed": 460,
+    "Black Wooden Framed": 460
+   },
+   "40×50 cm - 16×20”": {
+    "Digital Download": null,
+    "No Frame": 114,
+    "White Wooden Framed": 520,
+    "Wood Wooden Framed": 520,
+    "Dark Wood Wooden Framed": 520,
+    "Black Wooden Framed": 520
+   },
+   "40×60 cm - 16×24”": {
+    "Digital Download": null,
+    "No Frame": 125,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A2 (42×59.4 cm)": {
+    "Digital Download": null,
+    "No Frame": 128,
+    "White Wooden Framed": 585,
+    "Wood Wooden Framed": 585,
+    "Dark Wood Wooden Framed": 585,
+    "Black Wooden Framed": 585
+   },
+   "45×60 cm - 18×24”": {
+    "Digital Download": null,
+    "No Frame": 135,
+    "White Wooden Framed": 630,
+    "Wood Wooden Framed": 630,
+    "Dark Wood Wooden Framed": 630,
+    "Black Wooden Framed": 630
+   },
+   "50×70 cm - 20×28”": {
+    "Digital Download": null,
+    "No Frame": 148,
+    "White Wooden Framed": 730,
+    "Wood Wooden Framed": 730,
+    "Dark Wood Wooden Framed": 730,
+    "Black Wooden Framed": 730
+   },
+   "A1 (59.4×84.1 cm)": {
+    "Digital Download": null,
+    "No Frame": 172,
+    "White Wooden Framed": 800,
+    "Wood Wooden Framed": 800,
+    "Dark Wood Wooden Framed": 800,
+    "Black Wooden Framed": 800
+   },
+   "60×80 cm - 24×32”": {
+    "Digital Download": null,
+    "No Frame": 171,
+    "White Wooden Framed": 790,
+    "Wood Wooden Framed": 790,
+    "Dark Wood Wooden Framed": 790,
+    "Black Wooden Framed": 790
+   },
+   "60×90 cm - 24×36”": {
+    "Digital Download": null,
+    "No Frame": 175,
+    "White Wooden Framed": 890,
+    "Wood Wooden Framed": 890,
+    "Dark Wood Wooden Framed": 890,
+    "Black Wooden Framed": 890
+   },
+   "70×100 cm - 28×40”": {
+    "Digital Download": null,
+    "No Frame": 179,
+    "White Wooden Framed": 999,
+    "Wood Wooden Framed": 999,
+    "Dark Wood Wooden Framed": 999,
+    "Black Wooden Framed": 999
+   },
+   "75×100 cm - 30×40”": {
+    "Digital Download": null,
+    "No Frame": 186,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A0 (84.1×118.9 cm)": {
+    "Digital Download": null,
+    "No Frame": 199,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "25x25cm / 10x10\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30x30 cm / 12x12\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "35x35 cm / 14x14\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40x40 cm /16x16\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "45x45 cm /18x18\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "50x50 cm / 20x20\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "70x70 cm / 28x28\"": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   }
+  },
+  "6": {},
+  "square": {
+   "Digital Download": {
+    "Digital Download": 13.99,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "13×18 cm - 5×7”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "15×20 cm - 6×8”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "20×25 cm - 8×10”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "21×29.7 cm - 8×12”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "27×35 cm - 11×14”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "28×43 cm - (11×17”)": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A3 (29.7×42 cm)": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30×40 cm - 12×16”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30×45 cm - 12×18”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40×50 cm - 16×20”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40×60 cm - 16×24”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A2 (42×59.4 cm)": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "45×60 cm - 18×24”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "50×70 cm - 20×28”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A1 (59.4×84.1 cm)": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "60×80 cm - 24×32”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "60×90 cm - 24×36”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "70×100 cm - 28×40”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "75×100 cm - 30×40”": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "A0 (84.1×118.9 cm)": {
+    "Digital Download": null,
+    "No Frame": null,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "25x25cm / 10x10\"": {
+    "Digital Download": null,
+    "No Frame": 52,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "30x30 cm / 12x12\"": {
+    "Digital Download": null,
+    "No Frame": 57,
+    "White Wooden Framed": 120.95,
+    "Wood Wooden Framed": 120.95,
+    "Dark Wood Wooden Framed": 120.95,
+    "Black Wooden Framed": 120.95
+   },
+   "35x35 cm / 14x14\"": {
+    "Digital Download": null,
+    "No Frame": 61,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "40x40 cm /16x16\"": {
+    "Digital Download": null,
+    "No Frame": 64,
+    "White Wooden Framed": 149.95,
+    "Wood Wooden Framed": 149.95,
+    "Dark Wood Wooden Framed": 149.95,
+    "Black Wooden Framed": 149.95
+   },
+   "45x45 cm /18x18\"": {
+    "Digital Download": null,
+    "No Frame": 68,
+    "White Wooden Framed": null,
+    "Wood Wooden Framed": null,
+    "Dark Wood Wooden Framed": null,
+    "Black Wooden Framed": null
+   },
+   "50x50 cm / 20x20\"": {
+    "Digital Download": null,
+    "No Frame": 73,
+    "White Wooden Framed": 190.95,
+    "Wood Wooden Framed": 190.95,
+    "Dark Wood Wooden Framed": 190.95,
+    "Black Wooden Framed": 190.95
+   },
+   "70x70 cm / 28x28\"": {
+    "Digital Download": null,
+    "No Frame": 97,
+    "White Wooden Framed": 319.95,
+    "Wood Wooden Framed": 319.95,
+    "Dark Wood Wooden Framed": 319.95,
+    "Black Wooden Framed": 319.95
+   }
+  }
+ },
+ "labels": {
+  "size": "Size",
+  "frame": "Frame"
+ }
+}

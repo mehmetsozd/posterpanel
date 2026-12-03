@@ -1,0 +1,734 @@
+/* ── New batch (upload) ───────────────────────────────────────────────────── */
+.newBatch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.drop {
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+  transition: border-color 140ms var(--ease), background 140ms var(--ease);
+}
+
+.drop[data-dragging="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.drop[data-filled="true"] {
+  padding: var(--space-4);
+  border-style: solid;
+  border-color: var(--line);
+}
+
+.dropEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-7) var(--space-5);
+  border: 0;
+  background: transparent;
+  color: var(--text-dim);
+  cursor: pointer;
+}
+
+.dropEmpty strong {
+  color: var(--text);
+  font-size: var(--text-lg);
+}
+
+.dropEmpty span:last-child {
+  font-size: var(--text-sm);
+}
+
+.dropIcon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.group {
+  position: relative;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.group[data-incomplete="true"] {
+  border-color: var(--warn);
+  border-style: dashed;
+}
+
+.groupNo {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  z-index: 1;
+  min-width: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.6875rem;
+  font-weight: 650;
+  line-height: 20px;
+  text-align: center;
+}
+
+.groupPieces {
+  display: flex;
+  gap: 4px;
+}
+
+.piece {
+  position: relative;
+  width: 84px;
+  height: 112px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--surface-3);
+  cursor: grab;
+}
+
+.piece img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.piece button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--overlay);
+  color: var(--overlay-text);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 120ms var(--ease);
+}
+
+.piece:hover button,
+.piece button:focus-visible {
+  opacity: 1;
+}
+
+.addMore {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 96px;
+  height: 124px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.addMore:hover {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.newFoot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.newOptions {
+  display: flex;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.warn {
+  color: var(--warn);
+  font-size: var(--text-sm);
+  font-weight: 550;
+}
+
+/* ── Batch list ───────────────────────────────────────────────────────────── */
+.batchList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.batchRow {
+  display: grid;
+  grid-template-columns: auto minmax(160px, 1fr) minmax(0, 2fr) 180px;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 140ms var(--ease), transform 140ms var(--ease);
+}
+
+.batchRow:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-1px);
+}
+
+.batchThumbs {
+  display: flex;
+  width: 116px;
+}
+
+.batchThumbs img {
+  width: 38px;
+  height: 50px;
+  margin-right: -12px;
+  border: 2px solid var(--surface);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--surface-3);
+}
+
+.batchInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.batchChips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.batchProgress {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+@media (max-width: 1000px) {
+  .batchRow {
+    grid-template-columns: auto 1fr;
+  }
+}
+
+/* ── Batch header + stepper ───────────────────────────────────────────────── */
+.batchHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.batchHead h1 {
+  font-size: var(--text-xl);
+  letter-spacing: -0.01em;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 0 auto;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  list-style: none;
+}
+
+.steps li,
+.steps li button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-faint);
+  font-size: var(--text-sm);
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.steps li {
+  padding: 0 var(--space-3) 0 4px;
+  height: 30px;
+  border-radius: 999px;
+}
+
+.steps li button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.steps li button:disabled {
+  cursor: default;
+}
+
+.steps li span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface-3);
+}
+
+.steps li[data-state="done"],
+.steps li[data-state="done"] button {
+  color: var(--text-dim);
+}
+
+.steps li[data-state="done"] span {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.steps li[data-state="current"] {
+  background: var(--accent-soft);
+}
+
+.steps li[data-state="current"],
+.steps li[data-state="current"] button {
+  color: var(--accent-text);
+}
+
+.steps li[data-state="current"] span {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* ── Wizard ───────────────────────────────────────────────────────────────── */
+.wizard {
+  display: grid;
+  grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+  gap: var(--space-4);
+  height: calc(100vh - var(--topbar-height) - var(--dock-height) - 150px);
+  min-height: 560px;
+}
+
+.wizSide,
+.wizMain {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.wizSide {
+  gap: var(--space-3);
+  padding: var(--space-4);
+  overflow: hidden auto;
+}
+
+.wizCount {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  color: var(--text-dim);
+}
+
+.wizCount strong {
+  color: var(--text);
+  font-size: var(--text-xl);
+}
+
+.wizDots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wizDots button {
+  display: block;
+  width: 22px;
+  height: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface-3);
+  cursor: pointer;
+}
+
+.wizDots button[data-state="done"] {
+  background: var(--ok);
+}
+
+.wizDots button[data-state="current"] {
+  background: var(--accent);
+}
+
+.wizArt {
+  flex: none;
+  max-width: 260px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.wizVideo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+}
+
+.wizPicked {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.textButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-faint);
+  font-size: var(--text-xs);
+  cursor: pointer;
+}
+
+.textButton:hover {
+  color: var(--fail);
+}
+
+.pickedStrip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pickedStrip button {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-3);
+  cursor: pointer;
+}
+
+.pickedStrip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pickedStrip span {
+  position: absolute;
+  left: 3px;
+  bottom: 3px;
+  min-width: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.625rem;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.pickedStrip button:hover img {
+  opacity: 0.45;
+}
+
+.wizToolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.wizGrid {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--space-4);
+}
+
+.wizGrid ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mock {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+  cursor: pointer;
+  transition: border-color 120ms var(--ease), transform 120ms var(--ease);
+}
+
+.mock:hover {
+  transform: translateY(-2px);
+}
+
+.mock img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.mock[data-picked="true"] {
+  border-color: var(--accent);
+}
+
+.mockOrder {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  display: grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+.mockStar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: var(--star);
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.6));
+}
+
+.mockName {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 14px 8px 6px;
+  overflow: hidden;
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.72));
+  color: #fff;
+  font-size: var(--text-xs);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 120ms var(--ease);
+}
+
+.mock:hover .mockName,
+.mock:focus-visible .mockName {
+  opacity: 1;
+}
+
+.wizFoot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 1000px) {
+  .wizard {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .wizGrid {
+    max-height: 70vh;
+  }
+}
+
+/* ── Board ────────────────────────────────────────────────────────────────── */
+.runBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.runInfo {
+  display: grid;
+  grid-template-columns: auto minmax(160px, 320px) auto;
+  align-items: center;
+  gap: var(--space-4);
+  flex: 1;
+  min-width: 280px;
+}
+
+.runInfo strong {
+  font-size: var(--text-2xl);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.boardCard {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.boardCard[data-state="failed"] {
+  border-color: color-mix(in srgb, var(--fail) 45%, transparent);
+}
+
+.boardCard[data-state="sent"] {
+  border-color: color-mix(in srgb, var(--ok) 35%, transparent);
+}
+
+.boardArt {
+  position: relative;
+  align-self: start;
+}
+
+.boardBadges {
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.boardBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.boardCode {
+  color: var(--text);
+  font-size: var(--text-lg);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.boardCode:hover {
+  color: var(--accent-text);
+}
+
+.boardTitle {
+  overflow: hidden;
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.boardNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.boardNote[data-tone="ok"] {
+  color: var(--ok);
+}
+
+.boardNote[data-tone="fail"] {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--fail);
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.boardFail,
+.boardRun {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.boardRun {
+  align-items: stretch;
+}

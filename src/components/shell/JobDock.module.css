@@ -1,0 +1,198 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  height: var(--dock-height);
+  padding: 0 var(--space-6) 0 var(--space-4);
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  font-size: var(--text-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.bar:hover {
+  background: var(--surface-2);
+}
+
+.barIcon {
+  flex-shrink: 0;
+  color: var(--text-faint);
+}
+
+.idle {
+  flex: 1;
+  color: var(--text-faint);
+}
+
+.headJob {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.headTitle {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.headMessage {
+  overflow: hidden;
+  color: var(--text-dim);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.headProgress {
+  flex: 0 0 120px;
+  margin-left: auto;
+}
+
+.counts {
+  display: flex;
+  gap: var(--space-3);
+  color: var(--text-dim);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}
+
+.failed {
+  color: var(--fail);
+}
+
+.chevron,
+.chevronOpen {
+  flex-shrink: 0;
+  color: var(--text-faint);
+  transition: transform 160ms var(--ease);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.panel {
+  position: absolute;
+  right: 0;
+  bottom: var(--dock-height);
+  left: 0;
+  z-index: 10;
+  max-height: min(55vh, 420px);
+  overflow: auto;
+  border-top: 1px solid var(--line-strong);
+  background: var(--surface);
+  box-shadow: 0 -12px 32px var(--shadow-color);
+  animation: rise 160ms var(--ease);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.empty {
+  padding: var(--space-5) var(--space-6);
+  color: var(--text-faint);
+}
+
+.list {
+  margin: 0;
+  padding: var(--space-2) 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 16px 44px minmax(0, 1fr) auto 56px;
+  align-items: start;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-6) var(--space-2) var(--space-4);
+}
+
+.row:hover {
+  background: var(--surface-2);
+}
+
+.row > :first-child {
+  margin-top: 2px;
+}
+
+.id {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 20px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.line {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.title {
+  font-weight: 500;
+}
+
+.lane {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.message,
+.error {
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.message {
+  color: var(--text-dim);
+}
+
+.error {
+  color: var(--fail);
+}
+
+.when {
+  color: var(--text-faint);
+  font-size: var(--text-xs);
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-1);
+}
+
+.iconButton {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text-dim);
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+}

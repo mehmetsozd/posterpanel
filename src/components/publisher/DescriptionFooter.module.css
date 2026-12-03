@@ -1,0 +1,25 @@
+.muted {
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+}
+
+.muted strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.text {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.actions .muted {
+  margin-right: auto;
+}

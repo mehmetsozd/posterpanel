@@ -1,0 +1,133 @@
+/* Design tokens — "Galeri".
+   The panel is a wall for artwork: neutral, low-chroma surfaces so posters and
+   mockups carry the colour, one saturated accent for "the thing to do next".
+   Dark is the default (like a lightbox); light is one click away.
+   One accent per machine so the operator always knows which side they are on:
+   studio (Mac) = violet, publisher (Windows) = emerald.
+   --accent is for fills/borders; --accent-text keeps AA contrast when the
+   accent is used as text on a surface. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0d0e12;
+  --surface: #15171c;
+  --surface-2: #1c1f26;
+  --surface-3: #262a33;
+  --line: #262a32;
+  --line-strong: #383d49;
+  --input-bg: #101216;
+
+  --text: #eef0f4;
+  --text-dim: #a9afbc;
+  --text-faint: #7c8392;
+
+  --ok: #3ecf8e;
+  --warn: #f0b429;
+  --fail: #f2695f;
+  --info: #5aa9f5;
+  --star: #f5c542;
+  --ok-soft: rgb(62 207 142 / 0.14);
+  --warn-soft: rgb(240 180 41 / 0.14);
+  --fail-soft: rgb(242 105 95 / 0.14);
+  --info-soft: rgb(90 169 245 / 0.14);
+
+  --accent: #7c6cf6;
+  --accent-2: #b06cf6;
+  --accent-soft: rgb(124 108 246 / 0.18);
+  --accent-ink: #ffffff;
+  --accent-text: #b4a9ff;
+  --accent-gradient: linear-gradient(135deg, var(--accent), var(--accent-2));
+
+  --shadow-color: rgb(0 0 0 / 0.5);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-md: 0 10px 30px rgb(0 0 0 / 0.38);
+  --shadow-lg: 0 24px 64px rgb(0 0 0 / 0.55);
+  --backdrop: rgb(5 6 9 / 0.66);
+  /* Labels drawn on top of artwork/mockup images stay dark in any theme. */
+  --overlay: rgb(12 13 17 / 0.76);
+  --overlay-text: #ffffff;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  --rail-width: 236px;
+  --rail-width-collapsed: 68px;
+  --topbar-height: 60px;
+  --dock-height: 40px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --surface-2: #f3f4f7;
+  --surface-3: #e7e9ee;
+  --line: #e4e6eb;
+  --line-strong: #cfd3db;
+  --input-bg: #ffffff;
+
+  --text: #16181d;
+  --text-dim: #555b68;
+  --text-faint: #737a88;
+
+  --ok: #1f8f5c;
+  --warn: #946200;
+  --fail: #cc3a30;
+  --info: #2468b8;
+  --star: #c98a00;
+  --ok-soft: rgb(31 143 92 / 0.12);
+  --warn-soft: rgb(148 98 0 / 0.12);
+  --fail-soft: rgb(204 58 48 / 0.1);
+  --info-soft: rgb(36 104 184 / 0.1);
+
+  --accent: #6553ee;
+  --accent-2: #9a55ee;
+  --accent-soft: rgb(101 83 238 / 0.12);
+  --accent-ink: #ffffff;
+  --accent-text: #5341d4;
+
+  --shadow-color: rgb(22 24 29 / 0.12);
+  --shadow-sm: 0 1px 2px rgb(22 24 29 / 0.06);
+  --shadow-md: 0 10px 28px rgb(22 24 29 / 0.1);
+  --shadow-lg: 0 24px 60px rgb(22 24 29 / 0.18);
+  --backdrop: rgb(22 24 29 / 0.4);
+}
+
+:root[data-mode="publisher"] {
+  --accent: #22b88a;
+  --accent-2: #2aa6c9;
+  --accent-soft: rgb(34 184 138 / 0.16);
+  --accent-ink: #04221a;
+  --accent-text: #5ee0b4;
+}
+
+:root[data-mode="publisher"][data-theme="light"] {
+  --accent: #129a72;
+  --accent-2: #1787a8;
+  --accent-soft: rgb(18 154 114 / 0.12);
+  --accent-ink: #ffffff;
+  --accent-text: #0b7355;
+}

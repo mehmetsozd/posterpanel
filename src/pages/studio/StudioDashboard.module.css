@@ -1,0 +1,180 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(900px 280px at 0% 0%, var(--accent-soft), transparent 70%),
+    var(--surface);
+}
+
+.hero h1 {
+  margin-top: var(--space-1);
+  font-size: 2rem;
+  font-weight: 680;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.heroActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.heroCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 140ms var(--ease), transform 140ms var(--ease);
+}
+
+.heroCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.heroCard span:not(.heroIcon) {
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+}
+
+.heroCard[data-tone="accent"] {
+  border-color: transparent;
+  background: var(--accent-gradient);
+  color: #fff;
+}
+
+.heroCard[data-tone="accent"] span:not(.heroIcon) {
+  color: rgb(255 255 255 / 0.82);
+}
+
+.heroIcon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.heroCard[data-tone="accent"] .heroIcon {
+  background: rgb(255 255 255 / 0.18);
+  color: #fff;
+}
+
+.heroArrow {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  opacity: 0.6;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4);
+}
+
+.cardEmpty {
+  padding: var(--space-4);
+}
+
+.cardEmpty :global(.k-empty) {
+  padding: var(--space-5);
+  border: 0;
+}
+
+.batches,
+.attention {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.batches li + li,
+.attention li + li {
+  border-top: 1px solid var(--line);
+}
+
+.batch,
+.attentionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  color: inherit;
+  text-decoration: none;
+}
+
+.batch:hover,
+.attentionRow:hover {
+  background: var(--surface-2);
+}
+
+.batchThumbs {
+  display: flex;
+  flex: none;
+  width: 84px;
+}
+
+.batchThumbs img {
+  width: 34px;
+  height: 44px;
+  margin-right: -10px;
+  border: 2px solid var(--surface);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--surface-3);
+}
+
+.batchBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.attentionRow img {
+  flex: none;
+  width: 36px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+
+.attentionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.attentionError {
+  overflow: hidden;
+  color: var(--text-dim);
+  font-size: var(--text-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .hero,
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}

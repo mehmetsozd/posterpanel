@@ -1,0 +1,6 @@
+# Same bytes on both machines: LF everywhere (Node does not care), except the
+# Windows launcher, which cmd.exe wants with CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
